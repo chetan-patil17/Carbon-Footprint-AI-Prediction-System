@@ -20,7 +20,7 @@
 <br/>
 
 [![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Click_Here-2ea44f?style=for-the-badge)](https://carbon-footprint-ai.onrender.com)
-[![Repo](https://img.shields.io/badge/📁_Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/kunalkhaire302/carbon-footprint-ai)
+[![Repo](https://img.shields.io/badge/📁_Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/chetan-patil17/Carbon-Footprint-AI-Prediction-System))
 
 </div>
 
