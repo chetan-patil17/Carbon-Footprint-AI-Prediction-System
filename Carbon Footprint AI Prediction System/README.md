@@ -936,9 +936,9 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Kunal Khaire**
+**Chetan Patil**
 
-[![GitHub](https://img.shields.io/badge/GitHub-kunalkhaire302-181717?style=for-the-badge&logo=github)](https://github.com/kunalkhaire302)
+[![GitHub]([https://img.shields.io/badge/GitHub-kunalkhaire302-181717?style=for-the-badge&logo=github)](https://github.com/kunalkhaire302](https://github.com/chetan-patil17))
 
 ---
 
